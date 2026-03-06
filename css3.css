@@ -1,0 +1,182 @@
+/* hover underline modern */
+
+.navbar a{
+
+position:relative;
+}
+
+.navbar a::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-5px;
+width:0%;
+height:2px;
+background:#81A6C6;
+transition:0.3s;
+}
+
+.navbar a:hover::after{
+width:100%;
+}
+
+/* ORDER FORM */
+
+.order-section{
+
+max-width:500px;
+margin:40px auto;
+padding:0 15px;
+
+}
+
+.order-container{
+
+background:#EAEAEA;
+border: 2px solid #333446;
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+.order-container h2{
+
+font-family:'titleFont';
+
+margin-bottom:20px;
+
+}
+
+.order-container label{
+
+display:block;
+
+margin-top:12px;
+margin-bottom:5px;
+
+font-size:13px;
+
+}
+
+.order-container select,
+.order-container input{
+
+width:100%;
+
+padding:10px;
+
+border-radius:6px;
+
+border:1px solid #ccc;
+
+font-family:'textFont';
+
+}
+
+.order-btn{
+
+margin-top:20px;
+
+width:100%;
+
+padding:12px;
+
+background:#333446;
+color:#fff;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-family:'textFont';
+
+}
+
+
+/* CUSTOM DROPDOWN */
+
+.custom-select{
+position:relative;
+width:100%;
+margin-top:10px;
+}
+
+.select-selected{
+
+background:#fff;
+border:1px solid #ccc;
+padding:10px;
+font-size: 12px;
+border-radius:6px;
+
+cursor:pointer;
+
+}
+
+
+.select-options{
+position:relative;
+background:#fff;
+border:1px solid #ccc;
+border-radius:6px;
+font-size: 12px;
+max-height:0;
+overflow-y:auto;
+
+transition:max-height 0.3s ease;
+
+margin-top:5px;
+}
+
+.select-options div{
+
+padding:10px;
+
+cursor:pointer;
+
+}
+
+.select-options div:hover{
+
+background:#f1f1f1;
+
+}
+
+/* ketika aktif */
+
+.select-options.active{
+max-height:220px;
+}
+
+/* ================= DROPDOWN DENGAN ICON ================= */
+
+.select-options div{
+display:flex;
+align-items:center;
+gap:8px;
+padding:10px;
+cursor:pointer;
+}
+
+.select-options img{
+width:18px;
+height:18px;
+object-fit:contain;
+}
+
+.select-selected{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.select-selected img{
+width:18px;
+height:18px;
+object-fit:contain;
+}

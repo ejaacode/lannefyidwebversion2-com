@@ -1,0 +1,228 @@
+/* ================= FONT ================= */
+
+@font-face {
+    font-family: 'titleFont';
+    src: url('title1.ttf');
+}
+
+@font-face {
+    font-family: 'textFont';
+    src: url('text3.ttf');
+}
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ================= BODY ================= */
+
+body{
+    background: #F8F3E1;
+    font-family: textFont;
+    color: #333446;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+    width: 100%;
+    background: #333446;
+    box-shadow: 0 15px 15px rgba(0,0,0,0.45);
+    position: relative;
+    top:0;
+    left:0;
+    border-bottom-right-radius:20px;
+    border-bottom-left-radius:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    z-index:999;
+}
+
+/* container */
+.header-container{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    justify-content: flex-start;
+    align-items:center;
+    padding: 20px;
+}
+
+/* logo */
+.logo{
+    font-family:'titleFont';
+    font-size:30px;
+    letter-spacing:1px;
+    color: #EAEAEA;
+}
+
+/* HERO SPACE */
+.hero{
+    height:1px;
+}
+
+/* ================= BANNER ================= */
+
+.banner-section{
+    max-width:500px;
+    margin:1px auto;
+    padding:0 15px;
+}
+
+.banner-img{
+    width:100%;
+    height:auto;
+    border-radius:15px;
+    display:block;
+}
+
+.w1 {
+    text-align:center;
+    font-family: textFont;
+}
+
+.w1 p {
+    font-size: 13px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+}
+
+.b {
+    font-family: titleFont;
+    background:#EAEAEA;
+    padding:4px 10px;
+    border-radius: 5px;
+}
+
+/* ================= MODAL VALIDASI ================= */
+
+.order-modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    opacity:0;
+    pointer-events:none;
+    transition:0.3s;
+}
+
+.order-modal.active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+/* BOX VALIDASI */
+.order-box{
+    width:100%;
+    max-width:500px;
+    background:#333446; /* samakan warna header */
+    color:white;
+    border-radius:20px 20px 0 0;
+    padding:25px;
+    transform:translateY(100%);
+    transition:0.35s ease;
+}
+
+.order-modal.active .order-box{
+    transform:translateY(0);
+}
+
+/* MODAL HEADER & TEXT */
+.order-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.order-list p{
+    margin:8px 0;
+    font-size:14px;
+}
+
+/* TOMBOL KEMBALI & BUAT PESANAN */
+.order-btn{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+}
+
+.order-btn button{
+    background: white; /* hilangkan background default */
+    color: #333446;
+    border:1px solid white; /* border biar tombol keliatan */
+    border-radius:10px;
+    font-size:14px;
+    font-family:'textFont';
+    cursor:pointer;
+    width:48%; /* samakan lebar tombol */
+    padding:12px; /* samakan tinggi tombol */
+    text-align:center;
+    transition:0.25s ease;
+}
+
+.order-btn button:hover{
+    background:rgba(255,255,255,0.1);
+}
+
+/* ================= TOMBOL BUAT PESANAN ================= */
+
+#orderButton{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    background: #333446;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:all 0.25s ease;
+  font-family: textfont;
+}
+
+#orderButton:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(0,0,0,0.45);
+}
+
+#orderButton:active{
+    transform:scale(0.97);
+}
+
+/* ================= BLUR BACKGROUND SAAT MODAL ================= */
+
+body.modal-active > *:not(.order-modal) {
+    filter: blur(6px);
+    pointer-events: none; /* background tidak bisa diklik */
+    transition: filter 0.3s ease;
+}
+
+/* ================= FOCUS FORM ================= */
+input:focus,
+select:focus {
+    outline: 2px solid #333446; /* warna header */
+    outline-offset: 2px; /* biar ada jarak tipis dari field */
+    box-shadow: 0 0 4px rgba(51,52,70,0.5); /* efek lembut */
+}
+
+.option-icon{
+width:18px;
+height:18px;
+margin-right:8px;
+vertical-align:middle;
+}
+
+.option-item{
+display:flex;
+align-items:center;
+gap:8px;
+}

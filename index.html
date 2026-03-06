@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SMM Panel</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css2.css">
+<link rel="stylesheet" href="css3.css">
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+<div class="header-container">
+
+<div class="logo">
+LANNEFY SMM PANEL
+</div>
+
+</div>
+
+</header>
+
+<!-- SPACE CONTENT -->
+<section class="hero"></section>
+  <section class="banner-section">
+<img src="banner.png" alt="Banner Lannefy" class="banner-img">
+</section>
+  <br>
+  <div class="w1">
+    <h3>Welcome to <span class="b">LANNEFY SMM PANEL</span></h3>
+    <p>Platform SMM Panel yang menyediakan berbagai layanan peningkatan interaksi sosial media secara cepat, aman, dan terpercaya. <br>
+Menyediakan layanan followers dengan berbagai opsi pilihan kualitas serta dengan harga termurah.    
+          </p>
+  </div>
+  
+  <br>
+  
+  <!-- order 1 -->
+  <div class="step-item">
+
+<div class="step-number">1</div>
+
+<div class="step-text">
+Buat Pesanan Custom
+</div>
+
+</div>
+  
+  <section class="order-section">
+
+<div class="order-container">
+
+<h2>Order Layanan</h2>
+
+<!-- FORM 1 -->
+<label>Platform</label>
+<select id="platform">
+<option value="">Pilih Platform</option>
+<option value="Instagram">Instagram</option>
+<option value="TikTok">TikTok</option>
+</select>
+
+<!-- FORM 2 -->
+<label>Kategori Layanan</label>
+<select id="category">
+<option value="">Pilih Kategori</option>
+</select>
+
+<!-- FORM 3 -->
+<label>Pilih Layanan</label>
+<select id="service">
+<option value="">Pilih Layanan</option>
+</select>
+
+<!-- FORM 4 -->
+<label>Username / Link Profil</label>
+<input type="text" id="username" placeholder="contoh: @username">
+
+<!-- FORM 5 -->
+<label>Kuantitas</label>
+<input type="number" id="quantity" placeholder="masukkan jumlah">
+
+<!-- FORM 6 -->
+<label>Total Harga</label>
+<input type="text" id="totalPrice" readonly placeholder="total harga">
+
+<button id="orderButton">Buat Pesanan</button>
+  <p style="font-size: 13px; margin-top: 10px; text-align: center;">Order minimal Rp. 13.000</p>
+</div>
+
+</section>
+  
+  
+  <!-- VALIDASI PESANAN -->
+<div class="order-modal" id="orderModal">
+
+    <div class="order-box">
+
+        <h2>Validasi Pesanan</h2>
+
+        <div class="order-list">
+            <p><b>Platform :</b> <span id="vPlatform"></span></p>
+            <p><b>Kategori :</b> <span id="vCategory"></span></p>
+            <p><b>Layanan :</b> <span id="vService"></span></p>
+            <p><b>Username/link acc:</b> <span id="vUsername"></span></p>
+            <p><b>Jumlah Followers :</b> <span id="vQuantity"></span></p>
+            <p><b>Total Harga :</b> <span id="vPrice"></span></p>
+        </div>
+
+        <div class="order-btn">
+            <button id="backBtn">Kembali</button>
+            <button id="confirmBtn">Konfirmasi</button>
+        </div>
+
+    </div>
+
+</div>
+
+    <div class="step-item">
+
+<div class="step-number">2</div>
+
+<div class="step-text">
+Aturan Order
+</div>
+
+</div>
+  
+  <div class="order-section">
+    <div class="order-container">
+      <div class="aturan">
+        <h3> Sebelum membuat pesanan pastikan</h3>
+        <br>
+        <p>1. Akun tidak di privat</p>
+        <hr>
+        <p>2. [ PENTING ! ] Membuat pesanan platfom instagram harus Nonaktifkan fitur "Laporan untuk di tinjau" pada : pengaturan → ikuti & undang teman</p>
+        <hr>
+        <p>3. Jangan Ubah Profil (Nama, Foto Profil dan lain lain) jika pesanan masih dalam proses.</p>
+        <hr>
+        <p>4. Minimal pesanan = Rp. 13.000</p>
+        <hr>
+        <p>5. Membuat pesanan dibawah Rp. 13.000, dipastikan pesanan error dan TIDAK ADA REFUND !</p>
+        <br>
+        <br>
+        <h3> Syarat dan ketentuan</h3>
+        <br>
+        <p>1. Pastikan mengisi form username/link dengan benar, karena kami tidak bisa membatalkan pesanan !</p>
+        <hr>
+        <p>2. Jangan menggunakan lebih dari satu layanan sekaligus untuk username/link yang sama. Harap tunggu sampai status pesanan selesai.</p>
+        <hr>
+        <p>3. Setelah order dimasukan, jika username/link yang diinput tidak ditemukan (diganti/diprivate/dihapus), orderan akan otomatis menjadi completed dan tidak ada refund.</p>
+        <hr>
+        <p>4. Website ini serba otomatis, jadi hati-hati dan perhatikan link sebelum order dan tidak ada Refund.</p>
+        <hr>
+        <p>5. Jika dikonfirmasi layanan error, maka pembeli bisa memilih layanan lain yang tersedia.</p>
+        <hr>
+        <p>6. Layanan dengan harga rendah dapat mengalami berbagai masalah seperti pada drop rate maupun pada estimasi pesanan. (bisa juga layanan error)</p>
+        <hr>
+        <p>7. pesanan akan dikonfirmasikan selesai paling lambat 1-3 hari dan cepat 1-5 jam. jika dalam 7-10 hari pesanan belum ada yang masuk bisa hubungi admin kembali apakah layanan itu error atau tidak, jika layanan yang digunakan error maka pembeli bisa melakukan pemesanan ulang di layanan yang lainnya sesuai nominal sebelumnya.</p>
+        <hr>
+        <p>8. pesanan lama masuk karena ada beberapa faktor (1) Server sedang sibuk, (2) Antrian Panjang, (3) Layanan error.</p>
+        <hr>
+        <p>9. Buat pesanan > Bayar > Konfirmasi Admin > Pesanan diproses > SELESAI.</p>
+        <br>
+        <h3>Membuat pesanan sama dengan setuju dengan kebijakan dan ketentuan kami</h3>
+        <br>
+        <p style="text-align: center;">Terimakasih.</p>
+      </div>
+      
+    </div>
+  </div>
+  
+  
+<script src="script.js"></script>
+<script src="forceLightMobile.js"></script>
+</body>
+</html>

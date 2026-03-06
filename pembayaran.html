@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konfimasi Pembayaran Lannefy</title>
+
+<link rel="stylesheet" href="pembayaran.css">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- LOADING -->
+<div id="loading">
+<div class="spinner"></div>
+  <br>
+<p>Membuat Pesanan</p>
+</div>
+
+
+<!-- KONTEN -->
+<div id="content">
+
+<!-- VALIDASI PESANAN -->
+<div class="container">
+<h2>Detail Pesanan</h2>
+
+<p><b>Platform :</b> <span id="vPlatform"></span></p>
+<p><b>Kategori :</b> <span id="vCategory"></span></p>
+<p><b>Layanan :</b> <span id="vService"></span></p>
+<p><b>Username :</b> <span id="vUsername"></span></p>
+<p><b>Jumlah :</b> <span id="vQuantity"></span></p>
+<p><b>Total :</b> <span id="vTotal"></span></p>
+
+</div>
+
+
+<!-- PEMBAYARAN -->
+<div class="container">
+
+  <h2>Pembayaran</h2>
+
+  <p>
+    Mohon transfer ke nomor ini. <br>DANA 083171804227<br>
+    Sesuai nominal <b id="payTotal"></b> <br>
+    <br>
+    (Klik tombol dibawah setelah membayar dan kirimkan bukti tf ke admin)
+  </p>
+  <!-- TAMBAHAN: tombol cek status pesanan -->
+  <button id="checkStatusBtn">Cek Status Pesanan</button>
+  <br>
+  <br>
+  <p class="qris">
+    bayar pake payment lain? minta qris ke admin, 
+    <span id="qrisLink">klik disini</span>
+  </p>
+
+
+
+</div>
+</div>
+
+<script src="pembayaran.js"></script>
+<script src="forceLightMobile.js"></script>
+</body>
+</html>

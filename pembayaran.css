@@ -1,0 +1,136 @@
+/* ================= BODY ================= */
+
+body{
+
+background:#F8F3E1;
+font-family: textfont;
+margin:0;
+
+}
+
+
+/* ================= LOADING ================= */
+
+#loading{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background:#F8F3E1;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+z-index:999;
+
+}
+
+
+/* SPINNER */
+
+.spinner{
+
+width:40px;
+height:40px;
+
+border:7px solid #333446;
+border-top:4px solid #EAEAEA;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+
+}
+
+
+/* ================= CONTENT ================= */
+
+#content{
+
+display:none;
+padding:20px;
+max-width:500px;
+margin:auto;
+
+}
+
+
+/* ================= CONTAINER ================= */
+
+.container{
+
+background: #EAEAEA;
+padding:20px;
+border-radius:12px;
+border: 2px solid #333446;
+margin-bottom:15px;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+
+}
+
+
+.container h2{
+
+margin-bottom:10px;
+color:#333446;
+
+}
+
+
+.container p{
+
+font-size:14px;
+margin:6px 0;
+
+}
+
+
+/* LINK QRIS */
+
+.qris{
+
+margin-top:10px;
+
+}
+
+#qrisLink{
+
+color:#7A3CFF;
+cursor:pointer;
+
+}
+
+#qrisLink:hover{
+
+text-decoration:underline;
+
+}
+
+#checkStatusBtn {
+  background-color: #333446;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  font-family: textfont;
+}
+
+#checkStatusBtn:hover {
+  background-color: #333446;
+}

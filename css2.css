@@ -1,0 +1,81 @@
+@media (max-width:768px){
+
+.header-container{
+
+flex-direction:column;
+gap:10px;
+
+}
+
+
+.navbar{
+
+gap:18px;
+
+}
+
+
+.logo{
+
+font-size:24px;
+
+}
+
+}
+
+/* STEP LIST */
+
+.step-item{
+display:flex;
+align-items:center;
+gap:10px;
+
+max-width:500px;
+margin:15px auto;
+padding:0 15px;
+}
+
+/* angka bulat */
+
+.step-number{
+
+width:35px;
+height:35px;
+
+background:#333446;
+color:#EAEAEA;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-family:'textFont';
+font-size:16px;
+
+}
+
+/* text box */
+
+.step-text{
+background:#EAEAEA;
+padding:8px 12px;
+border-radius:5px;
+font-family:'textFont';
+}
+
+.aturan h3 {
+  font-weight: bold;
+  font-family: titlefont;
+  text-align: center;
+}
+
+.aturan p {
+  font-size: 12px;
+  
+}
+
+.aturan hr {
+  margin: 10px;
+}
