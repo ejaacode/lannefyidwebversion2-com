@@ -73,7 +73,7 @@ if(!name) return "";
 if(name.toLowerCase().includes("instagram")) return "instagram.png";
 if(name.toLowerCase().includes("tiktok")) return "tiktok.png";
 
-if(platform.value === "Instagram") return "Instagram.png";
+if(platform.value === "Instagram") return "instagram.png";
 if(platform.value === "TikTok") return "tiktok.png";
 
 return "";
